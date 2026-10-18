@@ -1,0 +1,9 @@
+# Runtime data (findings/reports/undo area/scan state) is not tracked
+assets/findings/*.csv
+reports/
+.findings/
+.undo/
+.scan_state.json
+__pycache__/
+*.pyc
+.DS_Store
